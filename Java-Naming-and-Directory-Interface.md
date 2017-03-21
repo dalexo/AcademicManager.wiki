@@ -2,6 +2,9 @@
 
 ![web.xml location](https://github.com/aligmic/AcademicManager/blob/master/Docs/wikiimages/webxmlloc.png)
 
+Οι γραμμές που σχετίζονται με το JNDI και που θα πρέπει να προστεθούν στο web.xml είναι highlighted στο ακόλουθο screenshot..
+ ![web.xml settings](https://github.com/aligmic/AcademicManager/blob/master/Docs/wikiimages/webxmlset.png)
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -13,15 +16,13 @@
 		<welcome-file>FrontEnd_Homepage.jsp</welcome-file>
 	</welcome-file-list>
 	<resource-ref>
-    <description>DB Connection</description>
-    <res-ref-name>AcademicManagerDB</res-ref-name>
-    <res-type>javax.sql.DataSource</res-type>
-    <res-auth>Container</res-auth>
-</resource-ref>
+		<description>DB Connection</description>
+		<res-ref-name>AcademicManagerDB</res-ref-name>
+		<res-type>javax.sql.DataSource</res-type>
+		<res-auth>Container</res-auth>
+	</resource-ref>
+</web-app>
 ```
-
-Οι γραμμές που σχετίζονται με το JNDI και που θα πρέπει να προστεθούν στο web.xml είναι highlighted στο ακόλουθο screenshot..
- ![web.xml settings](https://github.com/aligmic/AcademicManager/blob/master/Docs/wikiimages/webxmlset.png)
 
 Στην συνέχεια επειδή χρησιμοποιούμε το Eclipse το οποίο δημιουργεί ένα αντίγραφο των ρυθμίσεων του Tomcat στο project “Servers” θα πρέπει να τροποποιήσουμε εκεί το context.xml.
 

@@ -31,5 +31,20 @@
  Οι γραμμές που πρέπει να προστεθούν μέσα στο context.xml φαίνονται στο ακόλουθο screenshot..
 
 ![context.xml settings](https://github.com/aligmic/AcademicManager/blob/master/Docs/wikiimages/contextset.png)
- 
+
+```
+<Resource
+    name="AcademicManagerDB"
+    auth="Container"
+    type="javax.sql.DataSource"
+    maxActive="100"
+    maxIdle="30"
+    maxWait="10000"
+    driverClassName="org.mariadb.jdbc.Driver"
+    url="jdbc:mariadb://localhost/academic_manager"
+    username="manager"
+    password="123456"
+    />
+```
+
 Σημειώστε ότι στο username και password θα βάλετε τα credentials που έχετε ορίσει για την πρόσβαση τοπικά στην βάση σας (academic_manager).

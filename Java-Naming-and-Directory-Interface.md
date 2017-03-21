@@ -47,4 +47,4 @@
     />
 ```
 
-Σημειώστε ότι στο username και password θα βάλετε τα credentials που έχετε ορίσει για την πρόσβαση τοπικά στην βάση σας (academic_manager).
+**Σημειώστε ότι στο username και password θα βάλετε τα credentials που έχετε ορίσει για την πρόσβαση τοπικά στην βάση σας (academic_manager).**
